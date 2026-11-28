@@ -31,6 +31,7 @@
     "concept_doi": "10.5281/zenodo.24414710",
     "current_version": 2,
     "doi": "10.5281/zenodo.24414711",
+    "kind": "note",
     "lean_source": {
       "revision": "a89e0fb9ba0f9002502ec8125455c2c2a9281443",
       "url": "https://github.com/the-omega-institute/trureturing/blob/a89e0fb9ba0f9002502ec8125455c2c2a9281443/D5/S3/QuadraticForms/LarotondaPrincipalLogDistanceRefutation.lean"
@@ -55,10 +56,12 @@
     "title": "Trace-coupled counterexamples to Larotonda's principal-log distance conjecture: beyond the Antezana-Larotonda-Varela theorem",
     "versions": [
       {
+        "changelog": null,
         "previous_version": null,
         "published_on": "2026-11-23T17:07:20.643355476Z",
         "revision": "2",
-        "version": 2
+        "version": 2,
+        "version_label": null
       }
     ],
     "work": "larotonda-principal-log-distance"
