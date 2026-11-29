@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "larotonda-principal-log-distance",
-  "version": 2,
-  "repository_url": "https://github.com/mathesis-papers/larotonda-principal-log-distance",
-  "site_url": "https://papers.trureturing.org/larotonda-principal-log-distance/",
   "doi": "10.5281/zenodo.24414711",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/larotonda-principal-log-distance",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/larotonda-principal-log-distance/",
   "slides": [],
-  "visualizations": []
+  "version": 2,
+  "visualizations": [],
+  "work": "larotonda-principal-log-distance"
 }
