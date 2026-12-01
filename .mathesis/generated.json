@@ -19,9 +19,9 @@
   "sha256": {
     "CHANGELOG.md": "b795ba31c4c1cae71e130ea489652408cb7fa0349cf5a527493d5823a076858e",
     "CITATION.cff": "7836fb70fd6d6c175c8254d9d9de4f4a599a2fad2f5fe7ecdf9233dcc56a8370",
-    "CONTRIBUTING.md": "fafd66e63160b2a88f433af56d2af2b0f7bf6ed2fd417d46b54446ce07c627ff",
+    "CONTRIBUTING.md": "8ed3b77e4a766e844a7ee8fbcacf28b433ac5de67ea525d2d39fd0c434b31476",
     "LICENSES/CC-BY-4.0.txt": "58230517b7895aa219ff46a6ed63e67057a1582fb9ea054b16728a8c13525650",
-    "README.md": "7ebaa7b297e8bbbb2394cca7a262caa798628e9620a261090feb237b4b442580",
+    "README.md": "8ed7aa7bbf7e5d8909fd3a07ee3e15929d5b7f9eab34b61ac5b6817538addb5a",
     "formalization/nodes.json": "735a64d7657df52956173857bcf40bb0e14b9f4463efdcf7aa785af6c69c389f",
     "manuscript/larotonda-principal-log-distance/README.md": "9c6ad1450194fef8b9607b2a2e6c1a8f0e889acdbedf8bfefbebbe21260d3dd9",
     "manuscript/larotonda-principal-log-distance/checks.json": "fc660d8b1a1c6083b41a39cf63f6149d9693f8397f7235570c64a554d3f967c5",
@@ -32,5 +32,5 @@
     "paper.pdf": "9cb660db6c01e4c879c51e7d6ad10fc6a7ecaeae577cb392cb30bc95946ca534",
     "source.archive": "ce40c1aa6359d28c5395d4b4f8d636663bca9032a10be0771f33bbfd29a3ad91"
   },
-  "snapshot_identity": "095b583fad55ece173d435e44841fb68efe0f92031a3f8199d75644d93f9507a"
+  "snapshot_identity": "3934a29c369d770dd6bf6873d164e8b37f21a4ce336ac090cf8a7c9692303ab5"
 }
